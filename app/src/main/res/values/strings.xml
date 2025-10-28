@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">DemoApp</string>
+    <string-array name="countries">
+        <item>France</item>
+        <item>Italie</item>
+        <item>Esapagne</item>
+        <item>Hollande</item>
+        <item>Belgique</item>
+        <item>Suisse</item>
+    </string-array>
+</resources>
